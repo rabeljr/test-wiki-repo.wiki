@@ -1,2 +1,2 @@
-![alt text](https://avatars2.githubusercontent.com/u/44509840?s=15&v=4 "HMS Holdings")
+<img src="https://raw.githubusercontent.com/rabeljr/test-wiki-repo/master/hms-logo.png" width="100"><br>
 HMS Holdings Corp.
