@@ -1,14 +1,16 @@
 Welcome to the test-wiki-repo wiki!
 
-SRE Documentation
+SRE Automation Documentation
+---
 * Operating Systems
    * [RedHat](RedHat)
    * [Windows](Windows)
-* SQL Automation
+* SQL
    * [MySQL](asdf)
    * [PostgreSQL](asdf)
    * [Microsoft SQL](asdf)
-* SonarQube Automation
+* SonarQube
    * [Restore](asdf)
    * [Upgrade](asdf) 
-* WebLogic Automation
+* WebLogic
+* Palo Alto
