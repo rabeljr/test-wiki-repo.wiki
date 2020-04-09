@@ -1,5 +1,5 @@
-| Sidebar |
-|---------|
+| Index |
+| --- |
 | Home |
 | Page 1 |
 | Page 2 |
