@@ -1,4 +1,4 @@
-# Page Index
+# Pages Index
 * [Home](https://github.com/rabeljr/test-wiki-repo/wiki)<br>
 
 Automation
