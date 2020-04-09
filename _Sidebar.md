@@ -1,8 +1,7 @@
-Page Index
----
-* [Home](https://github.com/rabeljr/test-wiki-repo/wiki)
+# Page Index
+* [Home](https://github.com/rabeljr/test-wiki-repo/wiki)<br>
 
-<span>SRE Documentation</span>
+Automation
 ---
 * Operating Systems
    * [RedHat](RedHat)
