@@ -1,2 +1,2 @@
-![alt text](https://avatars2.githubusercontent.com/u/44509840?s=40&v=4 "HMS Holdings")<br>
+![alt text](https://tse3.mm.bing.net/th?id=OIP.7zKOwV5GZaJY6eHsECQpYQAAAA&pid=Api&rs=1 "HMS Holdings")<br>
 HMS Holdings Corp.
