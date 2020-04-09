@@ -6,11 +6,11 @@ Automation
 * Operating Systems
    * [RedHat](RedHat)
    * [Windows](Windows)
-* SQL Automation
+* SQL
    * [MySQL](asdf)
    * [PostgreSQL](asdf)
    * [Microsoft SQL](asdf)
-* SonarQube Automation
+* SonarQube
    * [Restore](asdf)
    * [Upgrade](asdf) 
-* WebLogic Automation
+* WebLogic
